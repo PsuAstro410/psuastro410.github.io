@@ -41,4 +41,4 @@ mv Astro410_Final_Exam_test.ipynb ../final
 
 ## Downloading Final exam on day exam taken
 
-On day of exam, final exam will be posted in google drive folder "Astro 410 Final Exam Fall 2026" shortly before 9:05 AM. Repeat previous steps to submit your individual final exam.
+On day of exam, final exam will be posted in google drive folder "Astro 410 Final Exam Fall 2026" shortly before 4:40 PM. Repeat previous steps to submit your individual final exam.
