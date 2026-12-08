@@ -32,7 +32,7 @@ Below are links to the lecture Jupyter Notebooks, in addition to being available
 - [Lecture 25](https://github.com/PsuAstro410/psuastro410.github.io/blob/main/lectures/lec25.ipynb), Dec. 3, [accept assignment](https://classroom50.org/PsuAstro410/410astro26/assignments/lecture-25/accept)
 - [Lecture 26](https://github.com/PsuAstro410/psuastro410.github.io/blob/main/lectures/lec26.ipynb), Dec. 8, [accept assignment](https://classroom50.org/PsuAstro410/410astro26/assignments/lecture-26/accept)
 - [Lecture 27](https://github.com/PsuAstro410/psuastro410.github.io/blob/main/lectures/lec27.ipynb), Dec. 10, [accept assignment](https://classroom50.org/PsuAstro410/410astro26/assignments/lecture-27/accept)
-- [Lecture 28](https://github.com/PsuAstro410/psuastro410.github.io/blob/main/lectures/lec27.ipynb), Dec. 15, [accept assignment](https://classroom50.org/PsuAstro410/410astro26/assignments/lecture-28/accept)
+- [Lecture 28](https://github.com/PsuAstro410/psuastro410.github.io/blob/main/lectures/lec28.ipynb), Dec. 15, [accept assignment](https://classroom50.org/PsuAstro410/410astro26/assignments/lecture-28/accept)
 
 To download lectures on Roar Collab, open RC Terminal Access, enter your lectures directory with `cd lectures`, and enter the command:
 
